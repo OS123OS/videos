@@ -1,0 +1,8 @@
+[
+ {
+  "datei": "wissen-zahlen-video.mp4",
+  "url": "https://raw.githubusercontent.com/OS123OS/videos/main/wissen-zahlen-video.mp4",
+  "titel": "Dieses Video wurde nie gefilmt 🎥 Es ist nur Zahlen 🔢",
+  "beschreibung": "Keine Kamera, kein Handy: Dieses Video wurde komplett ausgerechnet 🔢 Hättest du gedacht, dass du gerade nur Zahlen anschaust?\n\nQuellen und Grundlagen:\nBild 1080 × 1920 = 2 073 600 Pixel. Jedes Pixel: 3 Werte (Rot, Grün, Blau) zu je 8 Bit (0–255) → 256³ = 16 777 216 Farben.\n30 Bilder/s × 60 s = 1800 Bilder → 2 073 600 × 3 × 1800 ≈ 11,2 Mrd. Werte ≈ 11,2 GB unkomprimiert pro Minute.\nDiese Datei: 50,6 s, ca. 9,6 MB (H.264) – rund 980-mal kleiner als die Rohdaten. Videocodecs wie H.264 speichern nur wenige Bilder komplett und für die übrigen vor allem die Unterschiede zum vorherigen Bild (Bewegungskompensation).\n\nRecherche und Skript sorgfältig geprüft; Stimme und Animation mit KI-Unterstützung erstellt.\n\n🔔 Folgen für täglich neues Alltagswissen in unter einer Minute.\n\n#wissen #technik #video #computer #lernen"
+ }
+]
